@@ -1,4 +1,4 @@
-# Plaude Engineering Challenge
+# Slack HITL Agent
 
 AI-powered customer support agent with Slack-based human-in-the-loop approval workflow.
 
@@ -16,11 +16,13 @@ This project demonstrates a customer support agent that can:
 
 When approval is needed, the workflow sends a message to Slack with Approve/Reject buttons. The agent waits until a human responds, then continues with the appropriate action.
 
+Just for fun, do not use in production enviroments.
+
 ## Tech Stack
 
 - **Next.js 15** - React framework with App Router
 - **Vercel Workflow SDK** - Durable workflow execution
-- **OpenAI GPT-4o-mini** - Language model for the agent
+- **OpenAI GPT-5.1** - Language model for the agent
 - **Slack Web API** - Human-in-the-loop integration
 - **Tailwind CSS** - Styling
 
@@ -29,8 +31,8 @@ When approval is needed, the workflow sends a message to Slack with Approve/Reje
 ### 1. Clone and Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/plaude-challenge.git
-cd plaude-challenge
+git clone https://github.com/0xJeanmi/slack-HITL-agent.git
+cd slack-HITL-agent
 npm install
 ```
 
@@ -127,7 +129,7 @@ src/
 ## How It Works
 
 1. **User sends message** → Chat UI calls `/api/agent`
-2. **Agent analyzes request** → Uses GPT-4o-mini with instructions
+2. **Agent analyzes request** → Uses GPT-5.1 with instructions
 3. **Needs approval?**
    - **No** → Returns response immediately
    - **Yes** → Sends Slack message, marks as pending
@@ -152,7 +154,7 @@ APPROVAL REQUIREMENTS:
 
 ## Deploy to Vercel
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/YOUR_USERNAME/plaude-challenge)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/0xJeanmi/slack-HITL-agent.git)
 
 After deploying:
 1. Add environment variables in Vercel dashboard
